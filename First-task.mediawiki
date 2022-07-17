@@ -72,6 +72,5 @@ after that save the file and we just get in SD card on jetson nano  after that a
 
 But as for ROS we just paste the commands from Foxy Fitzroy on terminal the commands is in the next link:
 
-[Foxy Fitzroy ](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html#install-ros-2-packages
-)
+[Foxy Fitzroy ](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
 
